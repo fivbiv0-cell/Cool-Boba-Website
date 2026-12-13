@@ -1,0 +1,23 @@
+*{
+    font-family: "Oswald";
+    margin: 0;
+    padding: 0;
+    background-color: rgb(181, 255, 255);
+    color: rgb(239, 122, 122);
+}
+.oswald {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+body{
+    text-align: center;
+}
+h1{
+    font-style: italic;
+}
+img{
+    height: 200px;
+    width: 100px;
+}
